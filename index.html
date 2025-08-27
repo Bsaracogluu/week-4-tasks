@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Furniro</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        width: 1440px;
+        height: 4835px;
+        margin: auto;
+      }
+      .banner {
+        width: 1440px;
+        display: grid;
+        grid-template-columns: auto;
+        grid-template-rows: 1fr;
+      }
+
+      .header {
+        display: flex;
+        justify-content: space-between;
+        width: 1440px;
+        height: 100px;
+        background-color: white;
+        align-items: center;
+        text-align: center;
+      }
+      .header_left {
+        display: flex;
+        gap: 10px;
+        padding-left: 30px;
+        width: 185px;
+        height: 41px;
+        font-family: "Montserrat", sans-serif;
+        font-weight: bold;
+        font-size: 34px;
+        align-items: center;
+      }
+      .header_left img {
+        width: 50px;
+        height: 32px;
+      }
+      .header_mid {
+        width: 430px;
+        height: 24px;
+        display: flex;
+        gap: 50px;
+        font-size: 16px;
+        font-family: "Poppins", sans-serif;
+      }
+      .header_mid button {
+        all: unset;
+        cursor: pointer;
+      }
+      .header_right {
+        display: flex;
+        gap: 40px;
+        padding-right: 50px;
+      }
+      .header_right img {
+        width: 28px;
+        height: 28px;
+        cursor: pointer;
+      }
+      .mask_group {
+        background: url("img_file/img1.jpg") no-repeat center/cover;
+        position: relative;
+        width: 1440px;
+        height: 812px;
+      }
+
+      .box {
+        position: absolute;
+        top: 253px;
+        left: 739px;
+        width: 643px;
+        height: 443px;
+        background-color: #fff3e3;
+        box-sizing: border-box;
+        padding: 30px;
+        display: flex;
+        flex-direction: row;
+      }
+      .label {
+        font-family: "Poppins", sans-serif;
+      }
+      .label :nth-child(1) {
+        display: flex;
+        flex-direction: row;
+        letter-spacing: 3px;
+        line-height: 100%;
+        font-weight: 600px;
+        font-size: 16px;
+      }
+      .label :nth-child(2) {
+        display: flex;
+        font-size: 52px;
+        font-weight: bold;
+        width: 100%;
+        line-height: 65px;
+        color: #b88e2f;
+        padding-top: 10px;
+      }
+      .label :nth-child(3) {
+        display: flex;
+        flex-direction: row;
+        font-size: 52px;
+        font-weight: bold;
+        width: 100%;
+        line-height: 65px;
+        color: #b88e2f;
+      }
+      .label :nth-child(4) {
+        display: flex;
+        line-height: 24px;
+        font-size: 18px;
+        padding-top: 30px;
+      }
+      .label button {
+        all: unset;
+        display: flex;
+        width: 222px;
+        height: 74px;
+        background-color: #b88e2f;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        color: white;
+        font-size: 16px;
+        margin-top: 70px;
+        cursor: pointer;
+      }
+      .page_1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .page_1 h1 {
+        font-family: "Poppins", sans-serif;
+        font-size: 32px;
+        margin-top: 40px;
+        text-align: center;
+      }
+
+      .page_1 .intro {
+        display: block;
+        margin-top: -10px;
+        color: #666666;
+        font-family: "Poppins", sans-serif;
+        text-align: center;
+        font-size: 20px;
+      }
+
+      .box_img {
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+        margin: 30px auto;
+      }
+
+      .img_box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .img_box img {
+        display: block;
+        height: auto;
+      }
+
+      .img_box .caption {
+        margin-top: 10px;
+        font-size: 24px;
+        font-family: "Poppins", sans-serif;
+      }
+      .page_2 {
+        width: 1236px;
+        height: 1084px;
+        margin: auto;
+      }
+      .page_2 h1 {
+        text-align: center;
+      }
+      .container2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 32px;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+      }
+      .box2 {
+        display: flex;
+        overflow: hidden;
+        position: relative;
+        flex-direction: column;
+        width: 285px;
+        height: 446px;
+        background-color: #f4f5f7;
+        position: relative;
+      }
+
+      .box2 img:first-child {
+        width: 285px;
+        height: 301px;
+        display: block;
+      }
+
+      .box2 img:nth-child(2) {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        width: 48px;
+        height: 48px;
+      }
+      .productName {
+        font-family: "Poppins", sans-serif;
+        font-size: 24px;
+        font-weight: 600;
+        color: #3a3a3a;
+        display: flex;
+        line-height: 120%;
+        padding: 10px 0px 10px 15px;
+        margin-top: 15px;
+      }
+      .sortDescription {
+        font-family: "Poppins", sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        display: flex;
+        padding-left: 15px;
+        color: #898989;
+      }
+      .priceLine {
+        display: flex;
+        justify-content: space-between;
+        text-align: left;
+        padding: 10px 15px 0px 15px;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .price {
+        font-size: 20px;
+        font-weight: 600;
+      }
+      .priceDiscount {
+        font-weight: 400;
+        font-size: 16px;
+        text-decoration: line-through;
+        color: #b0b0b0;
+      }
+      .box2 .overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.5);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+
+      .box2:hover .overlay {
+        opacity: 1;
+      }
+
+      .overlay button {
+        background: #ffffff;
+        width: 202px;
+        height: 48px;
+        color: goldenrod;
+        font-weight: bold;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+      }
+
+      .overlay .actions {
+        display: flex;
+        gap: 20px;
+        color: white;
+        font-weight: bold;
+      }
+      .page2_button {
+        all: unset;
+        width: 245px;
+        height: 48px;
+        text-align: center;
+        display: block;
+        margin: 40px auto;
+        padding: 15px 40px;
+        border: solid #b88e2f;
+        color: #b88e2f;
+        font-family: "Poppins", sans-serif;
+        font-weight: 600;
+        font-size: 16px;
+        cursor: pointer;
+      }
+      .page_3 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #fef9f4;
+        padding: 60px 80px;
+        height: 670px;
+        font-family: "Poppins", sans-serif;
+        margin-top: 80px;
+      }
+
+      .page_3 .left {
+        flex: 1;
+        padding-right: 40px;
+      }
+
+      .page_3 .left h1 {
+        font-size: 40px;
+        font-weight: 700;
+        color: #222;
+        margin-bottom: 20px;
+      }
+
+      .page_3 .left p {
+        font-size: 16px;
+        font-weight: 500;
+        color: #666;
+        margin-bottom: 30px;
+        line-height: 150%;
+      }
+
+      .page_3 .left button {
+        background: #b48a2d;
+        color: #fff;
+        border: none;
+        padding: 14px 28px;
+        font-size: 16px;
+        font-weight: bold;
+        border-radius: 4px;
+        cursor: pointer;
+        transition: 0.3s;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .page_3 .left button:hover {
+        background: #9b7525;
+      }
+
+      .page_3 .right {
+        flex: 1.2;
+        display: flex;
+        gap: 20px;
+        overflow: hidden;
+      }
+
+      .page_3 .card {
+        position: relative;
+        flex: 1;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      .page_3 .card img {
+        width: 404px;
+        height: 582px;
+        object-fit: cover;
+      }
+
+      .page_3 .card .info {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        background: rgba(255, 255, 255, 0.9);
+        padding: 12px 18px;
+        border-radius: 6px;
+      }
+
+      .page_3 .card .info span {
+        font-size: 14px;
+        color: #666;
+      }
+
+      .page_3 .card .info h3 {
+        font-size: 20px;
+        font-weight: bold;
+        margin-top: 4px;
+        color: #222;
+      }
+
+      .page_3 .card .arrow {
+        position: absolute;
+        bottom: 20px;
+        right: 20px;
+        background: #b48a2d;
+        color: #fff;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        font-size: 18px;
+      }
+      .page_4 {
+        width: 1236px;
+        margin: 0 auto;
+        font-family: "Poppins", sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 80px 0;
+        margin-bottom: 80px;
+      }
+
+      .header_page4 {
+        text-align: center;
+        margin-bottom: 50px;
+      }
+
+      .inspiration-text {
+        color: #616161;
+        font-size: 20px;
+      }
+
+      .hashtag {
+        font-size: 40px;
+        font-weight: 700;
+        margin-top: 10px;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      .column {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      /* Görsellerin boyutlandırma kuralları */
+      .column:nth-child(1) .card:first-child img {
+        height: 582px;
+      }
+
+      .column:nth-child(2) .card:nth-child(1) img {
+        height: 486px;
+      }
+
+      .column:nth-child(2) .card:nth-child(2) img {
+        height: 310px;
+      }
+
+      .column:nth-child(3) .card:nth-child(1) img {
+        height: 310px;
+      }
+
+      .column:nth-child(3) .card:nth-child(2) img {
+        height: 486px;
+      }
+
+      .column:nth-child(4) .card:first-child img {
+        height: 582px;
+      }
+      .footer {
+        width: 1440px;
+        margin: auto;
+        font-family: "Poppins", sans-serif;
+        padding: 80px 0;
+      }
+
+      .footer-container {
+        display: flex;
+        justify-content: space-between;
+        width: 1236px;
+        margin: 0 auto;
+      }
+
+      .footer-column {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .footer-info {
+        width: 285px;
+      }
+
+      .footer-logo {
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 50px;
+      }
+
+      .footer-address {
+        color: #9f9f9f;
+        font-size: 16px;
+        line-height: 150%;
+      }
+
+      .column-title {
+        color: #9f9f9f;
+        font-size: 16px;
+        font-weight: 500;
+        margin-bottom: 40px;
+      }
+
+      .footer-links ul,
+      .footer-help ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .footer-links ul li,
+      .footer-help ul li {
+        margin-bottom: 40px;
+      }
+
+      .footer-links a,
+      .footer-help a {
+        text-decoration: none;
+        color: #000;
+        font-size: 16px;
+        font-weight: 500;
+      }
+
+      .footer-newsletter {
+        width: 300px;
+      }
+
+      .newsletter-form {
+        display: flex;
+        gap: 10px;
+      }
+
+      .newsletter-form input {
+        all: unset;
+        border-bottom: 1px solid #000;
+        padding: 5px 0;
+        width: 200px;
+        font-size: 14px;
+      }
+
+      .newsletter-form input::placeholder {
+        color: #9f9f9f;
+        font-size: 14px;
+      }
+
+      .newsletter-form button {
+        all: unset;
+        border-bottom: 1px solid #000;
+        padding: 5px 0;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      .footer-divider {
+        width: 1236px;
+        height: 1px;
+        background-color: #d8d8d8;
+        margin: 50px auto;
+      }
+
+      .footer-bottom {
+        text-align: left;
+        width: 1236px;
+        margin: 0 auto;
+        color: #000;
+        font-size: 16px;
+        font-weight: 500;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="banner">
+      <div class="header">
+        <div class="header_left">
+          <img src="img_file/icon.png" alt="" />
+          <span> Furniro </span>
+        </div>
+        <div class="header_mid">
+          <button>Home</button>
+          <button>Shop</button>
+          <button>About</button>
+          <button>Contact</button>
+        </div>
+        <div class="header_right">
+          <img src="img_file/icon1.png" alt="" />
+          <img src="img_file/icon2.png" alt="" />
+          <img src="img_file/icon3.png" alt="" />
+          <img src="img_file/icon4.png" alt="" />
+        </div>
+      </div>
+
+      <div class="mask_group">
+        <div class="box">
+          <div class="label">
+            <span>New Arrival</span>
+            <span>Discover Our </span>
+            <span>New Collection</span>
+            <span
+              >Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Voluptates fugit aliquam iusto voluptas omnis pariatur!</span
+            >
+            <button>BUY NOW</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="page_1">
+      <h1>Browse The Range</h1>
+      <span class="intro"
+        >Lorem ipsum dolor sit amet consectetur adipisicing elit.</span
+      >
+
+      <div class="box_img">
+        <div class="img_box">
+          <img src="img_file/img2.png" alt="" />
+          <span class="caption">Dining</span>
+        </div>
+        <div class="img_box">
+          <img src="img_file/img3.png" alt="" />
+          <span class="caption">Living</span>
+        </div>
+        <div class="img_box">
+          <img src="img_file/img4.png" alt="" />
+          <span class="caption">Bedroom</span>
+        </div>
+      </div>
+    </div>
+    <div class="page_2">
+      <h1>Our Product</h1>
+      <div class="container2">
+        <!-- Product 1 -->
+        <div class="box2">
+          <img src="img_file/Images.png" alt="" />
+          <img src="img_file/Discount.png" alt="" />
+          <span class="productName">Syltherine</span>
+          <span class="sortDescription">Stylish cafe chair</span>
+          <div class="priceLine">
+            <span class="price">Rp 2.500.000</span>
+            <span class="priceDiscount">Rp 3.500.000</span>
+          </div>
+          <div class="overlay">
+            <button>Add to cart</button>
+            <div class="actions">
+              <span>🔗 Share</span>
+              <span>⇄ Compare</span>
+              <span>♡ Like</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="box2">
+          <img src="img_file/img2.1.png" alt="" />
+          <span class="productName">Leviosa</span>
+          <span class="sortDescription">Stylish cafe chair</span>
+          <div class="priceLine">
+            <span class="price">Rp 2.500.000</span>
+          </div>
+          <div class="overlay">
+            <button>Add to cart</button>
+            <div class="actions">
+              <span>🔗 Share</span>
+              <span>⇄ Compare</span>
+              <span>♡ Like</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="box2">
+          <img src="img_file/img2.2.png" alt="" />
+          <img src="img_file/50dis.png" alt="" />
+          <span class="productName">Lolito</span>
+          <span class="sortDescription">Luxury big sofa</span>
+          <div class="priceLine">
+            <span class="price">Rp 7.000.000</span>
+            <span class="priceDiscount">Rp 14.000.000</span>
+          </div>
+          <div class="overlay">
+            <button>Add to cart</button>
+            <div class="actions">
+              <span>🔗 Share</span>
+              <span>⇄ Compare</span>
+              <span>♡ Like</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="box2">
+          <img src="img_file/img2.3.png" alt="" />
+          <img src="img_file/new.png" alt="" />
+          <span class="productName">Respira</span>
+          <span class="sortDescription">Outdoor bar table and stool</span>
+          <div class="priceLine">
+            <span class="price">Rp 500.000</span>
+          </div>
+          <div class="overlay">
+            <button>Add to cart</button>
+            <div class="actions">
+              <span>🔗 Share</span>
+              <span>⇄ Compare</span>
+              <span>♡ Like</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="box2">
+          <img src="img_file/img2.4.png" alt="" />
+          <span class="productName">Grifo</span>
+          <span class="sortDescription">Night lamp</span>
+          <div class="priceLine">
+            <span class="price">Rp 1.500.000</span>
+          </div>
+          <div class="overlay">
+            <button>Add to cart</button>
+            <div class="actions">
+              <span>🔗 Share</span>
+              <span>⇄ Compare</span>
+              <span>♡ Like</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="box2">
+          <img src="img_file/img2.5.png" alt="" />
+          <img src="img_file/new.png" alt="" />
+          <span class="productName">Muggo</span>
+          <span class="sortDescription">Small mug</span>
+          <div class="priceLine">
+            <span class="price">Rp 150.000</span>
+          </div>
+          <div class="overlay">
+            <button>Add to cart</button>
+            <div class="actions">
+              <span>🔗 Share</span>
+              <span>⇄ Compare</span>
+              <span>♡ Like</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="box2">
+          <img src="img_file/img2.6.png" alt="" />
+          <img src="img_file/50dis.png" alt="" />
+          <span class="productName">Pingky</span>
+          <span class="sortDescription">Cute bed set</span>
+          <div class="priceLine">
+            <span class="price">Rp 7.000.000</span>
+            <span class="priceDiscount">Rp 14.000.000</span>
+          </div>
+          <div class="overlay">
+            <button>Add to cart</button>
+            <div class="actions">
+              <span>🔗 Share</span>
+              <span>⇄ Compare</span>
+              <span>♡ Like</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="box2">
+          <img src="img_file/img2.7.png" alt="" />
+          <img src="img_file/new.png" alt="" />
+          <span class="productName">Potty</span>
+          <span class="sortDescription">Minimalist flower pot</span>
+          <div class="priceLine">
+            <span class="price">Rp 500.000</span>
+          </div>
+          <div class="overlay">
+            <button>Add to cart</button>
+            <div class="actions">
+              <span>🔗 Share</span>
+              <span>⇄ Compare</span>
+              <span>♡ Like</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="page2_button">Show More</button>
+    </div>
+    <section class="page_3">
+      <div class="left">
+        <h1>50+ Beautiful rooms inspiration</h1>
+        <p>
+          Our designer already made a lot of beautiful prototype of rooms that
+          inspire you
+        </p>
+        <button>Explore More</button>
+      </div>
+
+      <div class="right">
+        <div class="card">
+          <img src="img_file/room1.png" alt="room1" />
+          <div class="info">
+            <span>01 — Bed Room</span>
+            <h3>Inner Peace</h3>
+          </div>
+          <div class="arrow">→</div>
+        </div>
+        <div class="card">
+          <img src="img_file/room2.png" alt="room2" />
+        </div>
+      </div>
+    </section>
+    <section class="page_4">
+      <div class="header_page4">
+        <div class="title">
+          <span class="inspiration-text">Share your setup with</span>
+          <h2 class="hashtag">#FuniroFurniture</h2>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <div class="column">
+          <div class="card">
+            <img src="img_file/img4.1.png" alt="Furniture setup 1" />
+          </div>
+        </div>
+        <div class="column">
+          <div class="card">
+            <img src="img_file/img4.2.png" alt="Furniture setup 2" />
+          </div>
+          <div class="card">
+            <img src="img_file/img4.3.png" alt="Furniture setup 3" />
+          </div>
+        </div>
+        <div class="column">
+          <div class="card">
+            <img src="img_file/img4.4.png" alt="Furniture setup 4" />
+          </div>
+          <div class="card">
+            <img src="img_file/img4.5.png" alt="Furniture setup 5" />
+          </div>
+        </div>
+        <div class="column">
+          <div class="card">
+            <img src="img_file/img4.6.png" alt="Furniture setup 6" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column footer-info">
+          <h2 class="footer-logo">Funiro.</h2>
+          <p class="footer-address">
+            400 University Drive Suite 200 Coral Gables, <br />
+            FL 33134 USA
+          </p>
+        </div>
+
+        <div class="footer-column footer-links">
+          <h4 class="column-title">Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column footer-help">
+          <h4 class="column-title">Help</h4>
+          <ul>
+            <li><a href="#">Payment Options</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Privacy Policies</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column footer-newsletter">
+          <h4 class="column-title">Newsletter</h4>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter Your Email Address" />
+            <button type="submit">SUBSCRIBE</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <p>2023 furino. All rights reserved</p>
+      </div>
+    </footer>
+  </body>
+</html>
